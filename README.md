@@ -1,6 +1,6 @@
 # Sistem Joki Mobile Legends (Jokiml)
 
-## salva novian dinata 2305101023
+## Sofyan Dwi Saputro 2305101003
 
 Sistem Layanan Joki Mobile Legends berbasis **REST API & Web Interface** yang dibangun menggunakan **Laravel 13** dan **Laravel Sanctum** untuk memenuhi tugas **UTS Pemrograman WEB Fullstack**.
 
